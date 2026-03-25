@@ -1,0 +1,8 @@
+*.pyc
+.vscode/
+data_synthetic/*.npy
+lightning_logs/
+!data_synthetic/CARS_synthetic.npy
+!data_synthetic/Raman_synthetic.npy
+
+plots/figures/*
